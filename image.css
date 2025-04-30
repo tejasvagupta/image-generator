@@ -1,0 +1,151 @@
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start; /* Changed from center to flex-start */
+    height: 100vh;
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+}
+
+h1 {
+    margin-top: 20px; /* Added margin-top to create space from the top */
+    margin-bottom: 20px;
+    color: #333;
+    text-align: center;
+}
+
+.search-container {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+input[type="text"] {
+    padding: 10px;
+    width: 300px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    margin-right: 10px;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+input[type="text"]:focus {
+    border-color: #007BFF;
+}
+
+.material-symbols-outlined {
+    vertical-align: middle;
+    font-size: 24px;
+    cursor: pointer;
+    color: #007BFF;
+}
+
+main {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start; /* Changed from center to flex-start */
+    width: 100%;
+    padding-top: 20px; /* Added padding-top to create space from the search bar */
+}
+
+.container {
+    margin-top: 20px; /* Reduced margin-top */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+@media screen and (max-width: 920px) {
+    .container {
+        width: 80%;
+    }
+}
+
+.container img {
+    width: 300px;
+    height: 280px;
+}
+
+h2 {
+    color: #888;
+}body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start; /* Changed from center to flex-start */
+    height: 100vh;
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+}
+
+h1 {
+    margin-top: 20px; /* Added margin-top to create space from the top */
+    margin-bottom: 20px;
+    color: #333;
+    text-align: center;
+}
+
+.search-container {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+input[type="text"] {
+    padding: 10px;
+    width: 300px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    margin-right: 10px;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+input[type="text"]:focus {
+    border-color: #007BFF;
+}
+
+.material-symbols-outlined {
+    vertical-align: middle;
+    font-size: 24px;
+    cursor: pointer;
+    color: #007BFF;
+}
+
+main {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start; /* Changed from center to flex-start */
+    width: 100%;
+    padding-top: 20px; /* Added padding-top to create space from the search bar */
+}
+
+.container {
+    margin-top: 20px; /* Reduced margin-top */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+@media screen and (max-width: 920px) {
+    .container {
+        width: 80%;
+    }
+}
+
+.container img {
+    width: 300px;
+    height: 280px;
+}
+
+h2 {
+    color: #888;
+}
